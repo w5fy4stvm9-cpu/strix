@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [usestrix](https://github.com/usestrix) project's [strix](https://github.com/usestrix/strix). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original Apache-2.0 license is kept unchanged.
+
 <p align="center">
   <a href="https://strix.ai/">
     <img src="https://github.com/usestrix/.github/raw/main/imgs/cover.png" alt="Strix Banner" width="100%">
